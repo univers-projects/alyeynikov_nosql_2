@@ -1,0 +1,216 @@
+(semantic-search-scientific-articles) stove_profi@Olegs-iMac semantic_search_scientific_articles % uv run python3 /Users/stove_profi/PycharmProjects/neo/semantic_search_scientific_articles/scripts/04_search.py
+
+=== Semantic search: 'teaching machines to recognize objects in pictures' ===
+
+#1 score=0.828767 id=paper_378
+Title: Capturing knots in polymers
+Category: cond-mat.soft | Year: 2007.0
+Abstract: This paper visualizes a knot reduction algorithm...
+
+#2 score=0.826273 id=paper_3350
+Title: Symbolic sensors : one solution to the numerical-symbolic interface
+Category: physics.ins-det | Year: 2007.0
+Abstract: This paper introduces the concept of symbolic sensor as an extension of the smart sensor one. Then, the links between the physical world and the symbolic one are introduced. The creation of symbols is proposed within the frame of the pretopology theory. In order to adapt the sensor to the measuremen...
+
+#3 score=0.825566 id=paper_4115
+Title: The Mathematics
+Category: math.HO | Year: 2007.0
+Abstract: This is an essay that considering the knowledge structure and language of a different nature, attempts to build on an explanation of the object of study and characteristics of the mathematical science. We end up with a learning cycle of mathematics and a paradigm for education, namely Learn to struc...
+
+#4 score=0.817017 id=paper_610
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph | Year: 2007.0
+Abstract: Efficient control of a laser welding process requires the reliable prediction of process behavior. A statistical method of field modeling, based on normalized RBFNN, can be successfully used to predict the spatiotemporal dynamics of surface optical activity in the laser welding process. In this arti...
+
+#5 score=0.814621 id=paper_2240
+Title: Why should anyone care about computing with anyons?
+Category: quant-ph | Year: 2007.0
+Abstract: In this article we present a pedagogical introduction of the main ideas and recent advances in the area of topological quantum computation. We give an overview of the concept of anyons and their exotic statistics, present various models that exhibit topological behavior, and we establish their relat...
+
+=== Filtered search A: 'reinforcement learning', category=cs.LG, year>=2002 ===
+
+#1 score=0.778928 id=paper_9271
+Title: A Novel Model of Working Set Selection for SMO Decomposition Methods
+Category: cs.LG | Year: 2007.0
+Abstract: In the process of training Support Vector Machines (SVMs) by decomposition methods, working set selection is an important technique, and some exciting schemes were employed into this field. To improve working set selection, we propose a new model for working set selection in sequential minimal optim...
+
+#2 score=0.778754 id=paper_1027
+Title: A neural network approach to ordinal regression
+Category: cs.LG | Year: 2007.0
+Abstract: Ordinal regression is an important type of learning, which has properties of both classification and regression. Here we describe a simple and effective approach to adapt a traditional neural network to learn ordinal categories. Our approach is a generalization of the perceptron method for ordinal r...
+
+#3 score=0.766110 id=paper_2667
+Title: Supervised Feature Selection via Dependence Estimation
+Category: cs.LG | Year: 2007.0
+Abstract: We introduce a framework for filtering features that employs the Hilbert-Schmidt Independence Criterion (HSIC) as a measure of dependence between the features and the labels. The key idea is that good features should maximise such dependence. Feature selection for various supervised learning problem...
+
+#4 score=0.763840 id=paper_1273
+Title: Parametric Learning and Monte Carlo Optimization
+Category: cs.LG | Year: 2007.0
+Abstract: This paper uncovers and explores the close relationship between Monte Carlo Optimization of a parametrized integral (MCO), Parametric machine-Learning (PL), and `blackbox' or `oracle'-based optimization (BO). We make four contributions. First, we prove that MCO is mathematically identical to a broad...
+
+#5 score=0.757555 id=paper_6320
+Title: Statistical Mechanics of Nonlinear On-line Learning for Ensemble   Teachers
+Category: cs.LG | Year: 2007.0
+Abstract: We analyze the generalization performance of a student in a model composed of nonlinear perceptrons: a true teacher, ensemble teachers, and the student. We calculate the generalization error of the student analytically or numerically using statistical mechanics in the framework of on-line learning. ...
+
+=== Filtered search B: any category, year<=2015 ===
+
+#1 score=0.828767 id=paper_378
+Title: Capturing knots in polymers
+Category: cond-mat.soft | Year: 2007.0
+Abstract: This paper visualizes a knot reduction algorithm...
+
+#2 score=0.826273 id=paper_3350
+Title: Symbolic sensors : one solution to the numerical-symbolic interface
+Category: physics.ins-det | Year: 2007.0
+Abstract: This paper introduces the concept of symbolic sensor as an extension of the smart sensor one. Then, the links between the physical world and the symbolic one are introduced. The creation of symbols is proposed within the frame of the pretopology theory. In order to adapt the sensor to the measuremen...
+
+#3 score=0.825566 id=paper_4115
+Title: The Mathematics
+Category: math.HO | Year: 2007.0
+Abstract: This is an essay that considering the knowledge structure and language of a different nature, attempts to build on an explanation of the object of study and characteristics of the mathematical science. We end up with a learning cycle of mathematics and a paradigm for education, namely Learn to struc...
+
+#4 score=0.817017 id=paper_610
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph | Year: 2007.0
+Abstract: Efficient control of a laser welding process requires the reliable prediction of process behavior. A statistical method of field modeling, based on normalized RBFNN, can be successfully used to predict the spatiotemporal dynamics of surface optical activity in the laser welding process. In this arti...
+
+#5 score=0.814621 id=paper_2240
+Title: Why should anyone care about computing with anyons?
+Category: quant-ph | Year: 2007.0
+Abstract: In this article we present a pedagogical introduction of the main ideas and recent advances in the area of topological quantum computation. We give an overview of the concept of anyons and their exotic statistics, present various models that exhibit topological behavior, and we establish their relat...
+
+=== Filter comparison ===
+Filter A restricts results to cs.LG and the last five years available in this subset. Because the prepared subset contains only 2007 records, the cutoff is computed from the dataset itself instead of the current calendar year.
+Filter B is broad for this subset because every prepared record has year 2007, so it behaves close to plain semantic search while still demonstrating metadata filtering.
+
+=== Local cosine similarity top-5 ===
+
+#1 score=0.829367 id=paper_378
+Title: Capturing knots in polymers
+Category: cond-mat.soft | Year: 2007
+Abstract: This paper visualizes a knot reduction algorithm...
+
+#2 score=0.826006 id=paper_3350
+Title: Symbolic sensors : one solution to the numerical-symbolic interface
+Category: physics.ins-det | Year: 2007
+Abstract: This paper introduces the concept of symbolic sensor as an extension of the
+smart sensor one. Then, the links between the physical world and the symbolic
+one are introduced. The creation of symbols is proposed within the frame of the
+pretopology theory. In order to adapt the sensor to the measuremen...
+
+#3 score=0.825377 id=paper_4115
+Title: The Mathematics
+Category: math.HO | Year: 2007
+Abstract: This is an essay that considering the knowledge structure and language of a
+different nature, attempts to build on an explanation of the object of study
+and characteristics of the mathematical science. We end up with a learning
+cycle of mathematics and a paradigm for education, namely Learn to struc...
+
+#4 score=0.818052 id=paper_610
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph | Year: 2007
+Abstract: Efficient control of a laser welding process requires the reliable prediction
+of process behavior. A statistical method of field modeling, based on
+normalized RBFNN, can be successfully used to predict the spatiotemporal
+dynamics of surface optical activity in the laser welding process. In this
+arti...
+
+#5 score=0.814229 id=paper_3181
+Title: Python for Education: Computational Methods for Nonlinear Systems
+Category: nlin.CD | Year: 2007
+Abstract: We describe a novel, interdisciplinary, computational methods course that
+uses Python and associated numerical and visualization libraries to enable
+students to implement simulations for a number of different course modules.
+Problems in complex networks, biomechanics, pattern formation, and gene
+reg...
+
+=== Local dot product top-5 ===
+
+#1 score=0.829367 id=paper_378
+Title: Capturing knots in polymers
+Category: cond-mat.soft | Year: 2007
+Abstract: This paper visualizes a knot reduction algorithm...
+
+#2 score=0.826006 id=paper_3350
+Title: Symbolic sensors : one solution to the numerical-symbolic interface
+Category: physics.ins-det | Year: 2007
+Abstract: This paper introduces the concept of symbolic sensor as an extension of the
+smart sensor one. Then, the links between the physical world and the symbolic
+one are introduced. The creation of symbols is proposed within the frame of the
+pretopology theory. In order to adapt the sensor to the measuremen...
+
+#3 score=0.825377 id=paper_4115
+Title: The Mathematics
+Category: math.HO | Year: 2007
+Abstract: This is an essay that considering the knowledge structure and language of a
+different nature, attempts to build on an explanation of the object of study
+and characteristics of the mathematical science. We end up with a learning
+cycle of mathematics and a paradigm for education, namely Learn to struc...
+
+#4 score=0.818052 id=paper_610
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph | Year: 2007
+Abstract: Efficient control of a laser welding process requires the reliable prediction
+of process behavior. A statistical method of field modeling, based on
+normalized RBFNN, can be successfully used to predict the spatiotemporal
+dynamics of surface optical activity in the laser welding process. In this
+arti...
+
+#5 score=0.814229 id=paper_3181
+Title: Python for Education: Computational Methods for Nonlinear Systems
+Category: nlin.CD | Year: 2007
+Abstract: We describe a novel, interdisciplinary, computational methods course that
+uses Python and associated numerical and visualization libraries to enable
+students to implement simulations for a number of different course modules.
+Problems in complex networks, biomechanics, pattern formation, and gene
+reg...
+
+=== Local L2 distance top-5 (score = -distance) ===
+
+#1 score=-0.584180 id=paper_378
+Title: Capturing knots in polymers
+Category: cond-mat.soft | Year: 2007
+Abstract: This paper visualizes a knot reduction algorithm...
+
+#2 score=-0.589906 id=paper_3350
+Title: Symbolic sensors : one solution to the numerical-symbolic interface
+Category: physics.ins-det | Year: 2007
+Abstract: This paper introduces the concept of symbolic sensor as an extension of the
+smart sensor one. Then, the links between the physical world and the symbolic
+one are introduced. The creation of symbols is proposed within the frame of the
+pretopology theory. In order to adapt the sensor to the measuremen...
+
+#3 score=-0.590970 id=paper_4115
+Title: The Mathematics
+Category: math.HO | Year: 2007
+Abstract: This is an essay that considering the knowledge structure and language of a
+different nature, attempts to build on an explanation of the object of study
+and characteristics of the mathematical science. We end up with a learning
+cycle of mathematics and a paradigm for education, namely Learn to struc...
+
+#4 score=-0.603238 id=paper_610
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph | Year: 2007
+Abstract: Efficient control of a laser welding process requires the reliable prediction
+of process behavior. A statistical method of field modeling, based on
+normalized RBFNN, can be successfully used to predict the spatiotemporal
+dynamics of surface optical activity in the laser welding process. In this
+arti...
+
+#5 score=-0.609542 id=paper_3181
+Title: Python for Education: Computational Methods for Nonlinear Systems
+Category: nlin.CD | Year: 2007
+Abstract: We describe a novel, interdisciplinary, computational methods course that
+uses Python and associated numerical and visualization libraries to enable
+students to implement simulations for a number of different course modules.
+Problems in complex networks, biomechanics, pattern formation, and gene
+reg...
+
+=== Metric comparison ===
+Cosine top ids: ['paper_378', 'paper_3350', 'paper_4115', 'paper_610', 'paper_3181']
+Dot product top ids: ['paper_378', 'paper_3350', 'paper_4115', 'paper_610', 'paper_3181']
+L2 top ids: ['paper_378', 'paper_3350', 'paper_4115', 'paper_610', 'paper_3181']
+Cosine and dot product top-5 identical: True
+Cosine and L2 top-5 identical: True

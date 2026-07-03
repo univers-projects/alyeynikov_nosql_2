@@ -1,0 +1,286 @@
+(semantic-search-scientific-articles) stove_profi@Olegs-iMac semantic_search_scientific_articles % uv run python3 /Users/stove_profi/PycharmProjects/neo/semantic_search_scientific_articles/scripts/06_hybrid_search.py
+Documents: 10000
+Index: arxiv-papers
+Model: allenai/specter2_base
+Device: mps
+Candidate K: 20
+RRF k: 60
+
+
+######## Query: 'BERT fine-tuning' ########
+
+=== BM25 top-5 ===
+
+#1 id=paper_6243 score=19.136485
+Title: A New Measure of Fine Tuning
+Category: hep-ph | Year: 2007
+Abstract: The solution to fine tuning is one of the principal motivations for Beyond the Standard Model (BSM) Studies. However constraints on new physics indicate that many of these BSM models are also fine tuned (although to a mu...
+
+#2 id=paper_8389 score=17.550334
+Title: The NMSSM Solution to the Fine-Tuning Problem, Precision Electroweak
+  Constraints and the Largest LEP Higgs Event Excess
+Category: hep-ph | Year: 2007
+Abstract: We present an extended study of how the Next to Minimal Supersymmetric Model easily avoids fine-tuning in electroweak symmetry breaking for a SM-like light Higgs with mass in the vicinity of $100\gev$, as beautifully con...
+
+#3 id=paper_6984 score=16.633682
+Title: Fine-Tuning in Brane-antibrane Inflation
+Category: hep-th | Year: 2007
+Abstract: I give a brief overview of brane-antibrane inflation, with emphasis on the problems of tuning to get a flat potential in the KKLMMT framework, and recent work on the nature of superpotential corrections in that model....
+
+#4 id=paper_8717 score=13.528989
+Title: Natural SUSY Dark Matter: A Window on the GUT Scale
+Category: hep-ph | Year: 2007
+Abstract: One of the key motivations for supersymmetry is that it provides a natural candidate for dark matter. For a long time the density of this candidate particle fell within cosmological bounds across much of the SUSY paramet...
+
+#5 id=paper_3118 score=12.416325
+Title: Stability and hierarchy problems in string inspired braneworld scenarios
+Category: hep-th | Year: 2007
+Abstract: We generalise the RS braneworld model by taking into account a general stringy bulk containing the scalar dilaton field and the two-form Kalb-Ramond field, apart from gravity. Assuming small fluctuations around a RS back...
+
+=== Vector top-5 ===
+
+#1 id=paper_6406 score=0.864535
+Title: Misere quotients for impartial games: Supplementary material
+Category: math.CO | Year: 2007
+Abstract: We provide supplementary appendices to the paper Misere quotients for impartial games. These include detailed solutions to many of the octal games discussed in the paper, and descriptions of the algorithms used to comput...
+
+#2 id=paper_2535 score=0.853272
+Title: Introduction to Phase Transitions in Random Optimization Problems
+Category: cond-mat.stat-mech | Year: 2007
+Abstract: Notes of the lectures delivered in Les Houches during the Summer School on Complex Systems (July 2006)....
+
+#3 id=paper_6795 score=0.850034
+Title: Abstract Convexity and Cone-Vexing Abstractions
+Category: math.FA | Year: 2007
+Abstract: This talk is a write-up on some origins of abstract convexity and afew vexing limitations on the range of abstraction in convexity....
+
+#4 id=paper_8935 score=0.848104
+Title: The Compositions of the Differential Operations and Gateaux Directional
+  Derivative
+Category: math.CO | Year: 2007
+Abstract: In this paper we determine the number of the meaningful compositions of higher order of the differential operations and Gateaux directional derivative....
+
+#5 id=paper_4441 score=0.847275
+Title: Experimental local realism tests without fair sampling assumption
+Category: quant-ph | Year: 2007
+Abstract: Following the theoretical suggestion of Ref. [1,2], we present experimental results addressed to test restricted families of local realistic models, but without relying on the fair sampling assumption....
+
+=== Hybrid RRF top-5 ===
+
+#1 id=paper_6243 rrf_score=0.029214 (bm25 rank=1, vector rank=18)
+Title: A New Measure of Fine Tuning
+Category: hep-ph | Year: 2007
+Abstract: The solution to fine tuning is one of the principal motivations for Beyond the Standard Model (BSM) Studies. However constraints on new physics indicate that many of these BSM models are also fine tuned (although to a mu...
+
+#2 id=paper_6406 rrf_score=0.016393 (vector rank=1)
+Title: Misere quotients for impartial games: Supplementary material
+Category: math.CO | Year: 2007
+Abstract: We provide supplementary appendices to the paper Misere quotients for impartial games. These include detailed solutions to many of the octal games discussed in the paper, and descriptions of the algorithms used to comput...
+
+#3 id=paper_8389 rrf_score=0.016129 (bm25 rank=2)
+Title: The NMSSM Solution to the Fine-Tuning Problem, Precision Electroweak
+  Constraints and the Largest LEP Higgs Event Excess
+Category: hep-ph | Year: 2007
+Abstract: We present an extended study of how the Next to Minimal Supersymmetric Model easily avoids fine-tuning in electroweak symmetry breaking for a SM-like light Higgs with mass in the vicinity of $100\gev$, as beautifully con...
+
+#4 id=paper_2535 rrf_score=0.016129 (vector rank=2)
+Title: Introduction to Phase Transitions in Random Optimization Problems
+Category: cond-mat.stat-mech | Year: 2007
+Abstract: Notes of the lectures delivered in Les Houches during the Summer School on Complex Systems (July 2006)....
+
+#5 id=paper_6984 rrf_score=0.015873 (bm25 rank=3)
+Title: Fine-Tuning in Brane-antibrane Inflation
+Category: hep-th | Year: 2007
+Abstract: I give a brief overview of brane-antibrane inflation, with emphasis on the problems of tuning to get a flat potential in the KKLMMT framework, and recent work on the nature of superpotential corrections in that model....
+
+=== Hybrid membership comparison ===
+BM25 top ids: ['paper_3118', 'paper_6243', 'paper_6984', 'paper_8389', 'paper_8717']
+Vector top ids: ['paper_2535', 'paper_4441', 'paper_6406', 'paper_6795', 'paper_8935']
+Hybrid top ids: ['paper_2535', 'paper_6243', 'paper_6406', 'paper_6984', 'paper_8389']
+Hybrid docs absent from both individual top-5 lists: []
+
+
+######## Query: 'Yann LeCun convolutional networks' ########
+
+=== BM25 top-5 ===
+
+#1 id=paper_281 score=13.420233
+Title: On Punctured Pragmatic Space-Time Codes in Block Fading Channel
+Category: cs.IT | Year: 2007
+Abstract: This paper considers the use of punctured convolutional codes to obtain pragmatic space-time trellis codes over block-fading channel. We show that good performance can be achieved even when puncturation is adopted and th...
+
+#2 id=paper_1410 score=13.212758
+Title: Trellis-Coded Quantization Based on Maximum-Hamming-Distance Binary
+  Codes
+Category: cs.IT | Year: 2007
+Abstract: Most design approaches for trellis-coded quantization take advantage of the duality of trellis-coded quantization with trellis-coded modulation, and use the same empirically-found convolutional codes to label the trellis...
+
+#3 id=paper_1848 score=8.042930
+Title: Response of degree-correlated scale-free networks to stimuli
+Category: cond-mat.dis-nn | Year: 2007
+Abstract: The response of degree-correlated scale-free attractor networks to stimuli is studied. We show that degree-correlated scale-free networks are robust to random stimuli as well as the uncorrelated scale-free networks, whil...
+
+#4 id=paper_1143 score=7.965316
+Title: Optimization in Gradient Networks
+Category: cond-mat.stat-mech | Year: 2007
+Abstract: Gradient networks can be used to model the dominant structure of complex networks. Previous works have focused on random gradient networks. Here we study gradient networks that minimize jamming on substrate networks with...
+
+#5 id=paper_391 score=7.784176
+Title: Simulation of Robustness against Lesions of Cortical Networks
+Category: q-bio.NC | Year: 2007
+Abstract: Structure entails function and thus a structural description of the brain will help to understand its function and may provide insights into many properties of brain systems, from their robustness and recovery from damag...
+
+=== Vector top-5 ===
+
+#1 id=paper_4213 score=0.847941
+Title: Multilayer Perceptron with Functional Inputs: an Inverse Regression
+  Approach
+Category: math.ST | Year: 2007
+Abstract: Functional data analysis is a growing research field as more and more practical applications involve functional data. In this paper, we focus on the problem of regression and classification with functional predictors: th...
+
+#2 id=paper_4821 score=0.843092
+Title: The Netsukuku network topology
+Category: cs.NI | Year: 2007
+Abstract: In this document, we describe the fractal structure of the Netsukuku topology. Moreover, we show how it is possible to use the QSPN v2 on the high levels of the fractal....
+
+#3 id=paper_8935 score=0.842906
+Title: The Compositions of the Differential Operations and Gateaux Directional
+  Derivative
+Category: math.CO | Year: 2007
+Abstract: In this paper we determine the number of the meaningful compositions of higher order of the differential operations and Gateaux directional derivative....
+
+#4 id=paper_610 score=0.834600
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph | Year: 2007
+Abstract: Efficient control of a laser welding process requires the reliable prediction of process behavior. A statistical method of field modeling, based on normalized RBFNN, can be successfully used to predict the spatiotemporal...
+
+#5 id=paper_7372 score=0.831384
+Title: Adaptive classification of temporal signals in fixed-weights recurrent
+  neural networks: an existence proof
+Category: math.OC | Year: 2007
+Abstract: We address the important theoretical question why a recurrent neural network with fixed weights can adaptively classify time-varied signals in the presence of additive noise and parametric perturbations. We provide a mat...
+
+=== Hybrid RRF top-5 ===
+
+#1 id=paper_1143 rrf_score=0.030777 (bm25 rank=4, vector rank=6)
+Title: Optimization in Gradient Networks
+Category: cond-mat.stat-mech | Year: 2007
+Abstract: Gradient networks can be used to model the dominant structure of complex networks. Previous works have focused on random gradient networks. Here we study gradient networks that minimize jamming on substrate networks with...
+
+#2 id=paper_281 rrf_score=0.016393 (bm25 rank=1)
+Title: On Punctured Pragmatic Space-Time Codes in Block Fading Channel
+Category: cs.IT | Year: 2007
+Abstract: This paper considers the use of punctured convolutional codes to obtain pragmatic space-time trellis codes over block-fading channel. We show that good performance can be achieved even when puncturation is adopted and th...
+
+#3 id=paper_4213 rrf_score=0.016393 (vector rank=1)
+Title: Multilayer Perceptron with Functional Inputs: an Inverse Regression
+  Approach
+Category: math.ST | Year: 2007
+Abstract: Functional data analysis is a growing research field as more and more practical applications involve functional data. In this paper, we focus on the problem of regression and classification with functional predictors: th...
+
+#4 id=paper_1410 rrf_score=0.016129 (bm25 rank=2)
+Title: Trellis-Coded Quantization Based on Maximum-Hamming-Distance Binary
+  Codes
+Category: cs.IT | Year: 2007
+Abstract: Most design approaches for trellis-coded quantization take advantage of the duality of trellis-coded quantization with trellis-coded modulation, and use the same empirically-found convolutional codes to label the trellis...
+
+#5 id=paper_4821 rrf_score=0.016129 (vector rank=2)
+Title: The Netsukuku network topology
+Category: cs.NI | Year: 2007
+Abstract: In this document, we describe the fractal structure of the Netsukuku topology. Moreover, we show how it is possible to use the QSPN v2 on the high levels of the fractal....
+
+=== Hybrid membership comparison ===
+BM25 top ids: ['paper_1143', 'paper_1410', 'paper_1848', 'paper_281', 'paper_391']
+Vector top ids: ['paper_4213', 'paper_4821', 'paper_610', 'paper_7372', 'paper_8935']
+Hybrid top ids: ['paper_1143', 'paper_1410', 'paper_281', 'paper_4213', 'paper_4821']
+Hybrid docs absent from both individual top-5 lists: []
+
+
+######## Query: 'making computers understand human emotions from text' ########
+
+=== BM25 top-5 ===
+
+#1 id=paper_3664 score=21.608850
+Title: On the Development of Text Input Method - Lessons Learned
+Category: cs.CL | Year: 2007
+Abstract: Intelligent Input Methods (IM) are essential for making text entries in many East Asian scripts, but their application to other languages has not been fully explored. This paper discusses how such tools can contribute to...
+
+#2 id=paper_3661 score=17.003292
+Title: An Automated Evaluation Metric for Chinese Text Entry
+Category: cs.HC | Year: 2007
+Abstract: In this paper, we propose an automated evaluation metric for text entry. We also consider possible improvements to existing text entry evaluation metrics, such as the minimum string distance error rate, keystrokes per ch...
+
+#3 id=paper_7897 score=16.849346
+Title: Towards Understanding the Origin of Genetic Languages
+Category: q-bio.GN | Year: 2007
+Abstract: Molecular biology is a nanotechnology that works--it has worked for billions of years and in an amazing variety of circumstances. At its core is a system for acquiring, processing and communicating information that is un...
+
+#4 id=paper_7321 score=12.226135
+Title: Detecting anchoring in financial markets
+Category: q-fin.TR | Year: 2007
+Abstract: Anchoring is a term used in psychology to describe the common human tendency to rely too heavily (anchor) on one piece of information when making decisions. A trading algorithm inspired by biological motors, introduced b...
+
+#5 id=paper_8443 score=11.920191
+Title: Philosophy and Relativity
+Category: physics.hist-ph | Year: 2007
+Abstract: With his General Theory of Relativity, Albert Einstein produced a revolution in our conception of reality and of the knowledge we can obtain from it. This revolution can be viewed from philosophy as leading to one of the...
+
+=== Vector top-5 ===
+
+#1 id=paper_4893 score=0.828714
+Title: Opinion Dynamics and Sociophysics
+Category: physics.soc-ph | Year: 2007
+Abstract: No abstract given. Contents: I. Definition and Introduction II. Schelling Model III. Opinion Dynamics IV. Languages, Hierarchies and Football V. Future Directions...
+
+#2 id=paper_3664 score=0.822823
+Title: On the Development of Text Input Method - Lessons Learned
+Category: cs.CL | Year: 2007
+Abstract: Intelligent Input Methods (IM) are essential for making text entries in many East Asian scripts, but their application to other languages has not been fully explored. This paper discusses how such tools can contribute to...
+
+#3 id=paper_5681 score=0.809153
+Title: Extracting the hierarchical organization of complex systems
+Category: physics.soc-ph | Year: 2007
+Abstract: Extracting understanding from the growing ``sea'' of biological and socio-economic data is one of the most pressing scientific challenges facing us. Here, we introduce and validate an unsupervised method that is able to ...
+
+#4 id=paper_1157 score=0.802751
+Title: Novelty and Collective Attention
+Category: cs.CY | Year: 2007
+Abstract: The subject of collective attention is central to an information age where millions of people are inundated with daily messages. It is thus of interest to understand how attention to novel items propagates and eventually...
+
+#5 id=paper_2541 score=0.802055
+Title: Narratives within immersive technologies
+Category: cs.HC | Year: 2007
+Abstract: The main goal of this project is to research technical advances in order to enhance the possibility to develop narratives within immersive mediated environments. An important part of the research is concerned with the qu...
+
+=== Hybrid RRF top-5 ===
+
+#1 id=paper_3664 rrf_score=0.032522 (bm25 rank=1, vector rank=2)
+Title: On the Development of Text Input Method - Lessons Learned
+Category: cs.CL | Year: 2007
+Abstract: Intelligent Input Methods (IM) are essential for making text entries in many East Asian scripts, but their application to other languages has not been fully explored. This paper discusses how such tools can contribute to...
+
+#2 id=paper_7321 rrf_score=0.029514 (bm25 rank=4, vector rank=12)
+Title: Detecting anchoring in financial markets
+Category: q-fin.TR | Year: 2007
+Abstract: Anchoring is a term used in psychology to describe the common human tendency to rely too heavily (anchor) on one piece of information when making decisions. A trading algorithm inspired by biological motors, introduced b...
+
+#3 id=paper_4893 rrf_score=0.016393 (vector rank=1)
+Title: Opinion Dynamics and Sociophysics
+Category: physics.soc-ph | Year: 2007
+Abstract: No abstract given. Contents: I. Definition and Introduction II. Schelling Model III. Opinion Dynamics IV. Languages, Hierarchies and Football V. Future Directions...
+
+#4 id=paper_3661 rrf_score=0.016129 (bm25 rank=2)
+Title: An Automated Evaluation Metric for Chinese Text Entry
+Category: cs.HC | Year: 2007
+Abstract: In this paper, we propose an automated evaluation metric for text entry. We also consider possible improvements to existing text entry evaluation metrics, such as the minimum string distance error rate, keystrokes per ch...
+
+#5 id=paper_7897 rrf_score=0.015873 (bm25 rank=3)
+Title: Towards Understanding the Origin of Genetic Languages
+Category: q-bio.GN | Year: 2007
+Abstract: Molecular biology is a nanotechnology that works--it has worked for billions of years and in an amazing variety of circumstances. At its core is a system for acquiring, processing and communicating information that is un...
+
+=== Hybrid membership comparison ===
+BM25 top ids: ['paper_3661', 'paper_3664', 'paper_7321', 'paper_7897', 'paper_8443']
+Vector top ids: ['paper_1157', 'paper_2541', 'paper_3664', 'paper_4893', 'paper_5681']
+Hybrid top ids: ['paper_3661', 'paper_3664', 'paper_4893', 'paper_7321', 'paper_7897']
+Hybrid docs absent from both individual top-5 lists: []

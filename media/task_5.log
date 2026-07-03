@@ -1,0 +1,179 @@
+(semantic-search-scientific-articles) stove_profi@Olegs-iMac semantic_search_scientific_articles % uv run python3 /Users/stove_profi/PycharmProjects/neo/semantic_search_scientific_articles/scripts/05_chunking.py
+Index already exists: arxiv-chunks-fixed
+Index already exists: arxiv-chunks-semantic
+Selected longest abstracts: 30
+Word count range: 299-338
+Fixed chunks: 151
+Semantic chunks: 130
+Model: allenai/specter2_base
+Device: mps
+Max sequence length: 256
+Embedding batch size: 2
+Embedding chunks: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 76/76 [02:15<00:00,  1.78s/it]
+Embedding chunks: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 65/65 [01:34<00:00,  1.45s/it]
+Uploading arxiv-chunks-fixed: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:02<00:00,  1.37s/it]
+arxiv-chunks-fixed vector count: 151
+Uploading arxiv-chunks-semantic: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:02<00:00,  1.14s/it]
+arxiv-chunks-semantic vector count: 130
+
+=== Fixed chunks search: 'topological quantum computation with anyons' ===
+
+#1 score=0.809843 id=fixed_5047_0
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+Category: cond-mat.stat-mech | Year: 2007.0
+Chunk #0.0: We report the conjectures on the three-dimensional (3D) Ising model on simple orthorhombic lattices, together with the details of calculations for a putative exact solution. Two conjectures, an additional rotation in the fourth curled-up dimension and the weight factors on the eigenvectors, are proposed to serve as a boundary condition to deal with...
+
+#2 score=0.784207 id=fixed_7192_4
+Title: (Co)cyclic (co)homology of bialgebroids: An approach via (co)monads
+Category: math.KT | Year: 2007.0
+Chunk #4.0: B-Galois extension S \to T, a stable anti Yetter-Drinfel'd B-module T_S is constructed, such that the cyclic objects B^{\otimes_R *+1} \otimes_B T_S and T^ {\hat{\otimes}_S *+1} are isomorphic. As an application, we compute Hochschild and cyclic homology of a groupoid with coefficients, by tracing it back to the group case. In particular, we obtain...
+
+#3 score=0.766656 id=fixed_7848_5
+Title: The SN 1987A Link to Gamma-Ray Bursts
+Category: astro-ph | Year: 2007.0
+Chunk #5.0: sufficient matter above that lost to core- collapse (otherwise it would just beg the question of what ELSE they could possibly be). There is no need to invent exotica, such as collapsars or hypernovae, to account for GRBs....
+
+#4 score=0.765441 id=fixed_9775_4
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution of the Crust of Earth and the Biological Evolution
+Category: physics.geo-ph | Year: 2007.0
+Chunk #4.0: them. We have tried to develop an integrated view to explain some problems in the tectonics of Earth and evolution, bio-evolution, and planetary dynamics through U and Th geochemistry. We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to...
+
+#5 score=0.753719 id=fixed_5047_4
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+Category: cond-mat.stat-mech | Year: 2007.0
+Chunk #4.0: behavior and satisfying the scaling laws. The cooperative phenomena near the critical point are studied and the results obtained based on the conjectures are compared with those of the approximation methods and the experimental findings. The 3D to 2D crossover phenomenon differs with the 2D to 1D crossover phenomenon and there is a gradual crossove...
+
+=== Semantic chunks search: 'topological quantum computation with anyons' ===
+
+#1 score=0.823638 id=semantic_7192_4
+Title: (Co)cyclic (co)homology of bialgebroids: An approach via (co)monads
+Category: math.KT | Year: 2007.0
+Chunk #4.0: As an application, we compute Hochschild and cyclic homology of a groupoid with coefficients, by tracing it back to the group case. In particular, we obtain explicit expressions for ordinary Hochschild and cyclic homology of a groupoid....
+
+#2 score=0.809843 id=semantic_5047_0
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+Category: cond-mat.stat-mech | Year: 2007.0
+Chunk #0.0: We report the conjectures on the three-dimensional (3D) Ising model on simple orthorhombic lattices, together with the details of calculations for a putative exact solution. Two conjectures, an additional rotation in the fourth curled-up dimension and the weight factors on the eigenvectors, are proposed to serve as a boundary condition to deal with...
+
+#3 score=0.768864 id=semantic_9775_3
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution of the Crust of Earth and the Biological Evolution
+Category: physics.geo-ph | Year: 2007.0
+Chunk #3.0: We also emphasize the influence of U and Th in EZ on the development and evolution of life on Earth. We propose that since the Earth and planets were born in a united solar system, there should be some common mechanisms to create the similarities and differences between them. We have tried to develop an integrated view to explain some problems in t...
+
+#4 score=0.764136 id=semantic_9775_4
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution of the Crust of Earth and the Biological Evolution
+Category: physics.geo-ph | Year: 2007.0
+Chunk #4.0: We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to better understand the Earth and planets....
+
+#5 score=0.755955 id=semantic_5047_3
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+Category: cond-mat.stat-mech | Year: 2007.0
+Chunk #3.0: The cooperative phenomena near the critical point are studied and the results obtained based on the conjectures are compared with those of the approximation methods and the experimental findings. The 3D to 2D crossover phenomenon differs with the 2D to 1D crossover phenomenon and there is a gradual crossover of the exponents from the 3D values to t...
+
+=== Fixed chunks search: 'neural networks for regression and learning' ===
+
+#1 score=0.769174 id=fixed_9775_4
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution of the Crust of Earth and the Biological Evolution
+Category: physics.geo-ph | Year: 2007.0
+Chunk #4.0: them. We have tried to develop an integrated view to explain some problems in the tectonics of Earth and evolution, bio-evolution, and planetary dynamics through U and Th geochemistry. We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to...
+
+#2 score=0.768063 id=fixed_2929_3
+Title: Probing Inward Motions in Starless Cores Using The HCN J = 1-0 Hyperfine Transitions : A Pointing Survey Toward Central Regions
+Category: astro-ph | Year: 2007.0
+Chunk #3.0: HCN hyperfine line for all sources is similar. Moreover the dV values obtained from different HCN hyperfine lines for each source are nearly similar. These may mean that most of starless cores are in similar kinematic states across the layers of the cores. We identify 17 infall candidates using all available indicators such as the velocity shift dV...
+
+#3 score=0.761848 id=fixed_1659_2
+Title: The VVDS type-1 AGN sample: The faint end of the luminosity function
+Category: astro-ph | Year: 2007.0
+Chunk #2.0: sample with the large sample of bright AGN extracted from the SDSS DR3 (Richards et al., 2006b) and testing a number of different evolutionary models, we find that the model which better represents the combined luminosity functions, over a wide range of redshift and luminosity, is a luminosity dependent density evolution (LDDE) model, similar to th...
+
+#4 score=0.759324 id=fixed_1126_4
+Title: Sensitivity of solar off-limb line profiles to electron density stratification and the velocity distribution anisotropy
+Category: astro-ph | Year: 2007.0
+Chunk #4.0: and intensity ratio are relatively close to the values observed by UVCS although only isotropic velocity distributions are employed. These density profiles also reproduce the other considered observables with good accuracy. Thus the need for a strong anisotropy of the velocity distribution (i.e. a temperature anisotropy) is not so clear cut as prev...
+
+#5 score=0.756420 id=fixed_5897_0
+Title: CIV 1549 as an Eigenvector 1 Parameter for Active Galactic Nuclei
+Category: astro-ph | Year: 2007.0
+Chunk #0.0: [Abridged] We have been exploring a spectroscopic unification for all known types of broad line emitting AGN. The 4D Eigenvector 1 (4DE1) parameter space shows promise as a unification capable of organizing quasar diversity on a sequence primarily governed by Eddington ratio. This paper considers the role of CIV 1549 measures with special emphasis ...
+
+=== Semantic chunks search: 'neural networks for regression and learning' ===
+
+#1 score=0.777320 id=semantic_9775_4
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution of the Crust of Earth and the Biological Evolution
+Category: physics.geo-ph | Year: 2007.0
+Chunk #4.0: We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to better understand the Earth and planets....
+
+#2 score=0.770743 id=semantic_2594_0
+Title: The Evolution of Dark Matter Halo Properties in Clusters, Filaments, Sheets and Voids
+Category: astro-ph | Year: 2007.0
+Chunk #0.0: We use a series of N-body simulations of the LCDM cosmology to investigate the redshift evolution since z=1 of the properties and alignment with the large-scale structure of haloes in clusters, filaments, sheets and voids....
+
+#3 score=0.768151 id=semantic_1659_2
+Title: The VVDS type-1 AGN sample: The faint end of the luminosity function
+Category: astro-ph | Year: 2007.0
+Chunk #2.0: By combining our faint VVDS sample with the large sample of bright AGN extracted from the SDSS DR3 (Richards et al., 2006b) and testing a number of different evolutionary models, we find that the model which better represents the combined luminosity functions, over a wide range of redshift and luminosity, is a luminosity dependent density evolution...
+
+#4 score=0.767265 id=semantic_9199_1
+Title: High resolution mid-infrared spectroscopy of ultraluminous infrared galaxies
+Category: astro-ph | Year: 2007.0
+Chunk #1.0: We employ diagnostics based on the fine-structure lines, as well as the EWs and luminosities of PAH features and the strength of the 9.7um silicate absorption feature (S_sil), to explore the power source behind the infrared emission in ULIRGs. We show that the IR emission from the majority of ULIRGs is powered mostly by star formation, with only ~2...
+
+#5 score=0.765140 id=semantic_2929_2
+Title: Probing Inward Motions in Starless Cores Using The HCN J = 1-0 Hyperfine Transitions : A Pointing Survey Toward Central Regions
+Category: astro-ph | Year: 2007.0
+Chunk #2.0: The dV distribution of each HCN hyperfine line for all sources is similar. Moreover the dV values obtained from different HCN hyperfine lines for each source are nearly similar. These may mean that most of starless cores are in similar kinematic states across the layers of the cores....
+
+=== Fixed chunks search: 'galaxy evolution and star formation' ===
+
+#1 score=0.826512 id=fixed_3924_0
+Title: Dark matter in the Milky Way, II. the HI gas distribution as a tracer of the gravitational potential
+Category: astro-ph | Year: 2007.0
+Chunk #0.0: Context. Gas within a galaxy is forced to establish pressure balance against gravitational forces. The shape of an unperturbed gaseous disk can be used to constrain dark matter models. Aims. We derive the 3-D HI volume density distribution for the Milky Way out to a galactocentric radius of 40 kpc and a height of 20 kpc to constrain the Galactic ma...
+
+#2 score=0.815017 id=fixed_7327_3
+Title: The Color Magnitude Distribution of Field Galaxies to z~3: the evolution and modeling of the blue sequence
+Category: astro-ph | Year: 2007.0
+Chunk #3.0: For a two-state model with high and low star formation, the duty cycle is constrained to be > 40% and the contrast between the states must be a factor > 5 (or a scatter in log(SFR) of > 0.35 dex around the mean). However, episodic models do not explain the observed tail of very red galaxies, primarily Distant Red Galaxies (DRGs), which may have cea...
+
+#3 score=0.812100 id=fixed_7327_4
+Title: The Color Magnitude Distribution of Field Galaxies to z~3: the evolution and modeling of the blue sequence
+Category: astro-ph | Year: 2007.0
+Chunk #4.0: (DRGs), which may have ceased star formation altogether or are more heavily obscured. Finally, the relative number density of red, luminous MV < -20.5 galaxies increases by a factor of ~ 6 from z = 2.7 to z = 0.5, as does their contribution to the total rest-frame V-band luminosity density. We are likely viewing the progressive formation of red, pa...
+
+#4 score=0.807906 id=fixed_9496_2
+Title: Lyman Break Galaxies at z~1 and the evolution of the dust attenuation in star-forming galaxies with the redshift
+Category: astro-ph | Year: 2007.0
+Chunk #2.0: that some bare stellar populations are also directly visible. The median SED of the BLBGs is consistent with their containing the same stellar population as the RLBGs but with a lower dust content. The luminosity function of our LBG sample at z~1 is similar to the luminosity function of NUV-selected galaxies at the same redshift. The integrated lum...
+
+#5 score=0.807032 id=fixed_2594_0
+Title: The Evolution of Dark Matter Halo Properties in Clusters, Filaments, Sheets and Voids
+Category: astro-ph | Year: 2007.0
+Chunk #0.0: We use a series of N-body simulations of the LCDM cosmology to investigate the redshift evolution since z=1 of the properties and alignment with the large-scale structure of haloes in clusters, filaments, sheets and voids. We find that: (i) Once a rescaling of the halo mass with M*, the mass scale collapsing at redshift z, is performed, there is no...
+
+=== Semantic chunks search: 'galaxy evolution and star formation' ===
+
+#1 score=0.823701 id=semantic_3924_0
+Title: Dark matter in the Milky Way, II. the HI gas distribution as a tracer of the gravitational potential
+Category: astro-ph | Year: 2007.0
+Chunk #0.0: Context. Gas within a galaxy is forced to establish pressure balance against gravitational forces. The shape of an unperturbed gaseous disk can be used to constrain dark matter models. Aims. We derive the 3-D HI volume density distribution for the Milky Way out to a galactocentric radius of 40 kpc and a height of 20 kpc to constrain the Galactic ma...
+
+#2 score=0.823613 id=semantic_2594_0
+Title: The Evolution of Dark Matter Halo Properties in Clusters, Filaments, Sheets and Voids
+Category: astro-ph | Year: 2007.0
+Chunk #0.0: We use a series of N-body simulations of the LCDM cosmology to investigate the redshift evolution since z=1 of the properties and alignment with the large-scale structure of haloes in clusters, filaments, sheets and voids....
+
+#3 score=0.811635 id=semantic_7327_2
+Title: The Color Magnitude Distribution of Field Galaxies to z~3: the evolution and modeling of the blue sequence
+Category: astro-ph | Year: 2007.0
+Chunk #2.0: One particular set of models, episodic star formation, reproduces the detailed properties very well. For a two-state model with high and low star formation, the duty cycle is constrained to be > 40% and the contrast between the states must be a factor > 5 (or a scatter in log(SFR) of > 0.35 dex around the mean). However, episodic models do not expl...
+
+#4 score=0.807652 id=semantic_9496_2
+Title: Lyman Break Galaxies at z~1 and the evolution of the dust attenuation in star-forming galaxies with the redshift
+Category: astro-ph | Year: 2007.0
+Chunk #2.0: The luminosity function of our LBG sample at z~1 is similar to the luminosity function of NUV-selected galaxies at the same redshift. The integrated luminosity densities of z~1 LBGs and NUV-selected galaxies are very consistent. We show that star formation rates (SFRs) estimated from UV measurements and corrected using the IRX-beta method provide a...
+
+#5 score=0.807520 id=semantic_7327_3
+Title: The Color Magnitude Distribution of Field Galaxies to z~3: the evolution and modeling of the blue sequence
+Category: astro-ph | Year: 2007.0
+Chunk #3.0: Finally, the relative number density of red, luminous MV < -20.5 galaxies increases by a factor of ~ 6 from z = 2.7 to z = 0.5, as does their contribution to the total rest-frame V-band luminosity density. We are likely viewing the progressive formation of red, passively evolving galaxies....

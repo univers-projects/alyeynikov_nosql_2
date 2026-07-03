@@ -1,0 +1,48 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*$py.class
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+AGENTS.md
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Local configuration and generated pipeline artifacts
+.env
+.env.*
+!.env.example
+data/
+embeddings/
+
+# Large downloaded datasets and generated archives
+arxiv-metadata-oai-snapshot.json
+arxiv.zip
+*.parquet
+*.npy
+*.npz
+
+# Local tool and model caches
+.cache/
+.huggingface/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Local logs and scratch output
+*.log
+task.log
+!media/*.log
